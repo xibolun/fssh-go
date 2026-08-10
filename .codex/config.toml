@@ -1,0 +1,31 @@
+# Mamre project metadata for planning, implementation, and review workflows.
+
+[project]
+name = "fssh-go"
+language = "go"
+provider = "github"
+repository = "https://github.com/xibolun/fssh-go"
+reference_repository = "https://github.com/xibolun/fssh"
+
+[requirements]
+path = "requirements"
+id_pattern = "REQ-[0-9]{3}"
+directory_pattern = "REQ-[0-9]{3}-[a-z0-9-]+"
+plan_file = "plan.md"
+status_values = ["planned", "in-progress", "blocked", "completed"]
+
+[issues]
+provider = "github"
+repository = "https://github.com/xibolun/fssh-go"
+require_requirement_link = true
+require_acceptance_criteria = true
+require_verification = true
+close_only_after_verification = true
+labels = ["requirement", "implementation", "bug", "documentation"]
+
+[workflow]
+plan_skill = "m-plan"
+build_skill = "m-build"
+review_skill = "m-review"
+preserve_unrelated_changes = true
+require_tests_for_code_changes = true

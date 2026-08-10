@@ -1,0 +1,11 @@
+/bin/
+/dist/
+*.log
+/tmp/
+.fssh_env
+.env
+.idea/
+.vscode/
+*.swp
+coverage.out
+
