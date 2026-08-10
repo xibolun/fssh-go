@@ -8,7 +8,10 @@ repository = "https://github.com/xibolun/fssh-go"
 reference_repository = "https://github.com/xibolun/fssh"
 
 [requirements]
-path = "requirements"
+# Canonical requirement records live outside the source Git worktree.
+# This absolute path is the single project-level source of truth and is
+# independent of the workflow process's current working directory.
+path = "/home/anolis/project/mamre/requirements/fssh-go"
 id_pattern = "REQ-[0-9]{3}"
 directory_pattern = "REQ-[0-9]{3}-[a-z0-9-]+"
 plan_file = "plan.md"
@@ -27,5 +30,6 @@ labels = ["requirement", "implementation", "bug", "documentation"]
 plan_skill = "m-plan"
 build_skill = "m-build"
 review_skill = "m-review"
+branch_pattern = "issue/{issue_number}"
 preserve_unrelated_changes = true
 require_tests_for_code_changes = true
