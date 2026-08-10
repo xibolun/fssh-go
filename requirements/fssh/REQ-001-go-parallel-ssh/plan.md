@@ -10,6 +10,8 @@
 - Repository: `https://github.com/xibolun/fssh-go`
 - Issue: `https://github.com/xibolun/fssh-go/issues/2`
 - Branch: `issue/2-go-parallel-ssh`
+- Commit: `3fee264`
+- Pull request: `https://github.com/xibolun/fssh-go/pull/3`
 - Labels: `requirement`, `implementation`
 - Requirement path: `requirements/fssh/REQ-001-go-parallel-ssh/plan.md`
 - Reference repository: `https://github.com/xibolun/fssh`
